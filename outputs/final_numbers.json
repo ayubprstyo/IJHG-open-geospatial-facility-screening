@@ -1,0 +1,191 @@
+{
+ "K": {
+  "ADM1": {
+   "Level": "ADM1",
+   "K": 3,
+   "Silhouette": 0.562,
+   "Davies_Bouldin": 0.769,
+   "Calinski_Harabasz": 15.218,
+   "Selected": true
+  },
+  "ADM2": {
+   "Level": "ADM2",
+   "K": 2,
+   "Silhouette": 0.72,
+   "Davies_Bouldin": 1.1,
+   "Calinski_Harabasz": 167.188,
+   "Selected": true
+  }
+ },
+ "ARI_vs_orig": {
+  "ADM1": 1.0,
+  "ADM2": 0.9604407178296465
+ },
+ "changed_adm2": [
+  {
+   "unit_name": "Kota Magelang",
+   "province": "Central Java",
+   "cluster": 0,
+   "cl": 1
+  },
+  {
+   "unit_name": "Penajam Paser Utara",
+   "province": "East Kalimantan",
+   "cluster": 1,
+   "cl": 0
+  }
+ ],
+ "pop": {
+  "ADM1": 271315687.625,
+  "ADM2": 271375158.45336914,
+  "ADM1_at": 276015689.6875,
+  "ADM2_at": 296967705.7597656
+ },
+ "cross_parent_all519": {
+  "ARI": 0.326455588608736,
+  "NMI": 0.13962455266132542
+ },
+ "bench": {
+  "hosp_nat": 0.4964788732394366,
+  "pc_pusk_nat": 0.2848467322151533,
+  "pc_pusk_klinik_nat": 0.13533937895026107,
+  "counts_hosp": [
+   0.7183848169040419,
+   1.7169308774738638e-06
+  ],
+  "counts_pc": [
+   0.5449820775584192,
+   0.0008598601829376836
+  ],
+  "rates": [
+   0.03926661573720397,
+   0.8254954318044286
+  ],
+  "FPR_off": [
+   0.07838044308632544,
+   0.6594905989525148
+  ],
+  "FPR_cov": [
+   0.605546643985934,
+   0.00014785196211688747
+  ],
+  "cov_median": 0.396011396011396,
+  "cov_q": [
+   0.24274891774891774,
+   0.6778155706727136
+  ],
+  "cov_over1": [
+   "West Nusa Tenggara",
+   "East Nusa Tenggara",
+   "Maluku"
+  ],
+  "cov_cluster": {
+   "0": 0.38109487766238337,
+   "1": 2.235294117647059,
+   "2": 0.6938775510204082
+  },
+  "pc_cluster": {
+   "0": 0.14405637458817266,
+   "1": 0.04824561403508772,
+   "2": 1.5625
+  }
+ },
+ "nfd_check": {
+  "spearman": 0.9905271199388846,
+  "median_abs_diff_km": 3.2658320492373605e-11
+ },
+ "p38": {
+  "K": 3,
+  "sil": 0.5813474571417544,
+  "sizes": {
+   "0": 34,
+   "2": 3,
+   "1": 1
+  },
+  "ARI_unchanged32_vs34": 1.0,
+  "cross_ARI": 0.326455588608736,
+  "cross_NMI": 0.13962455266132542,
+  "members": {
+   "1": [
+    "Maluku"
+   ],
+   "2": [
+    "Bengkulu",
+    "Jakarta Special Capital Region",
+    "West Nusa Tenggara"
+   ]
+  },
+  "new_prov": [
+   {
+    "prov38": "Papua",
+    "facility_count": 10,
+    "FPR": 1.02,
+    "NFD_KM": 31.95,
+    "cl38": 0
+   },
+   {
+    "prov38": "Papua Barat Daya",
+    "facility_count": 11,
+    "FPR": 1.97,
+    "NFD_KM": 63.4,
+    "cl38": 0
+   },
+   {
+    "prov38": "Papua Pegunungan",
+    "facility_count": 31,
+    "FPR": 2.24,
+    "NFD_KM": 26.89,
+    "cl38": 0
+   },
+   {
+    "prov38": "Papua Selatan",
+    "facility_count": 11,
+    "FPR": 2.09,
+    "NFD_KM": 125.22,
+    "cl38": 0
+   },
+   {
+    "prov38": "Papua Tengah",
+    "facility_count": 4,
+    "FPR": 0.29,
+    "NFD_KM": 87.76,
+    "cl38": 0
+   },
+   {
+    "prov38": "West Papua",
+    "facility_count": 12,
+    "FPR": 2.39,
+    "NFD_KM": 130.96,
+    "cl38": 0
+   }
+  ],
+  "moran_knn6": {
+   "FPR": [
+    -0.037365249442523445,
+    0.476
+   ],
+   "NFD_KM": [
+    0.2378095769343186,
+    0.005
+   ]
+  }
+ },
+ "moran_queen_cc": {
+  "ADM1_FPR": [
+   -0.08146417189145749,
+   0.417
+  ],
+  "ADM1_NFD_KM": [
+   0.1970569608028018,
+   0.112
+  ],
+  "ADM2_FPR": [
+   0.1026646999968662,
+   0.017
+  ],
+  "ADM2_NFD_KM": [
+   0.3297891221376715,
+   0.001
+  ]
+ }
+}

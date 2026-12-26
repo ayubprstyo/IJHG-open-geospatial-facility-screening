@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the article below."
+title: "Code and derived data for: Using open geospatial data to support healthcare facility distribution governance in Indonesia"
+authors:
+  - family-names: Prasetyo
+    given-names: Ayub
+    affiliation: "Department of Industrial Engineering, Gunadarma University, Depok, Indonesia"
+  - family-names: Amalia
+    given-names: Firda
+    affiliation: "Department of Industrial Engineering, Gunadarma University, Depok, Indonesia"
+date-released: 2026-12-26
+license: MIT
+keywords:
+  - health governance
+  - healthcare facility distribution
+  - open geospatial data
+  - OpenStreetMap
+  - spatial aggregation
+  - Indonesia
+preferred-citation:
+  type: article
+  title: "Using open geospatial data to support healthcare facility distribution governance in Indonesia"
+  authors:
+    - family-names: Prasetyo
+      given-names: Ayub
+    - family-names: Amalia
+      given-names: Firda
+  journal: "International Journal of Health Governance"
+  doi: "10.1108/IJHG-08-2026-0190"
+  year: 2026

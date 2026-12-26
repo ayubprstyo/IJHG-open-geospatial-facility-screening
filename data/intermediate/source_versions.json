@@ -1,0 +1,69 @@
+{
+ "hdx_last_modified": "2026-10-11T14:17:33.234415",
+ "hdx_resources": [
+  {
+   "name": "Health Facilities (OSM), GeoJSON",
+   "url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/IDN/health_facilities/hotosm_idn_health_facilities_osm_geojson.zip",
+   "last_modified": "2026-10-11T14:17:25.902887"
+  },
+  {
+   "name": "Health Facilities (OSM), GeoPackage",
+   "url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/IDN/health_facilities/hotosm_idn_health_facilities_osm_gpkg.zip",
+   "last_modified": "2026-10-11T14:17:25.902303"
+  },
+  {
+   "name": "Health Facilities (OSM), GeoParquet",
+   "url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/IDN/_layers/osm/health_facilities.parquet",
+   "last_modified": "2026-10-11T14:17:25.903056"
+  },
+  {
+   "name": "Health Facilities (OSM), KML",
+   "url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/IDN/health_facilities/hotosm_idn_health_facilities_osm_kml.zip",
+   "last_modified": "2026-10-11T14:17:25.902709"
+  },
+  {
+   "name": "Health Facilities (OSM), Shapefile",
+   "url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/IDN/health_facilities/hotosm_idn_health_facilities_osm_shp.zip",
+   "last_modified": "2026-10-11T14:17:25.902535"
+  },
+  {
+   "name": "Health Facilities (OSM), STAC Collection",
+   "url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/IDN/health_facilities/hotosm_idn_health_facilities_osm_metadata.json",
+   "last_modified": "2026-10-11T14:17:25.903412"
+  },
+  {
+   "name": "Health Facilities (OSM), Vector Tiles (PMTiles)",
+   "url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/IDN/health_facilities/hotosm_idn_health_facilities_osm.pmtiles",
+   "last_modified": "2026-10-11T14:17:25.903219"
+  },
+  {
+   "name": "Health Facilities, Data Quality Report",
+   "url": "https://production-raw-data-api.s3.amazonaws.com/ISO3/IDN/health_facilities/hotosm_idn_health_facilities_report.html",
+   "last_modified": "2026-10-11T14:17:33.234415"
+  }
+ ],
+ "hdx_used": "https://production-raw-data-api.s3.amazonaws.com/ISO3/IDN/health_facilities/hotosm_idn_health_facilities_osm_geojson.zip",
+ "worldpop_used": "https://data.worldpop.org/GIS/Population/Global_2015_2030/R2025A/2020/IDN/v1/1km_ua/constrained/idn_pop_2020_CN_1km_R2025A_UA_v1.tif",
+ "gb_ADM1": {
+  "boundaryID": "IDN-ADM1-65028918",
+  "boundaryYearRepresented": "2017",
+  "buildDate": "Dec 12, 2023",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "admUnitCount": "34",
+  "gjDownloadURL": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/IDN/ADM1/geoBoundaries-IDN-ADM1.geojson"
+ },
+ "gb_ADM2": {
+  "boundaryID": "IDN-ADM2-22746128",
+  "boundaryYearRepresented": "2020",
+  "buildDate": "Dec 12, 2023",
+  "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023",
+  "admUnitCount": "519",
+  "gjDownloadURL": "https://github.com/wmgeolab/geoBoundaries/raw/9469f09/releaseData/gbOpen/IDN/ADM2/geoBoundaries-IDN-ADM2.geojson"
+ },
+ "raster_total": 273748288.0,
+ "raster_crs": "EPSG:4326",
+ "raster_res": [
+  0.0083333333,
+  0.0083333333
+ ]
+}

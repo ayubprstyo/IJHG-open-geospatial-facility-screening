@@ -1,0 +1,15 @@
+# Versions used for the reported analysis where known
+pandas==2.2.2
+numpy==2.0.2
+geopandas==1.1.3
+shapely==2.1.2
+rasterio==1.5.0
+rasterstats
+scikit-learn==1.6.1
+scipy==1.16.3
+libpysal
+esda
+matplotlib==3.10.0
+openpyxl
+pyogrio
+requests
